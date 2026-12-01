@@ -12,6 +12,7 @@ extends Node
 @export var tutorial_overlay: TutorialOverlay
 @export var item_stack_list_panel: ItemStackListPanel
 @export var cutscene_player: VideoStreamPlayer
+@export var music_player: AudioStreamPlayer
 
 var _gate: FeatureGate
 var _was_paused := false
@@ -43,6 +44,7 @@ func play_cutscene(stream: VideoStream) -> bool:
 func _on_cutscene_finished() -> void:
 	cutscene_player.hide()
 	get_tree().paused = _was_paused
+	music_player.play()
 
 
 func _exit_tree() -> void:

@@ -102,8 +102,9 @@ items_root = NodePath("Items")
 world_ui = NodePath("WorldUI")
 telescope_assembly = NodePath("Machines/Telescope")
 
-[node name="WorldUI" parent="." unique_id=1811817518 node_paths=PackedStringArray("map_regions") instance=ExtResource("27_world_ui")]
+[node name="WorldUI" parent="." unique_id=1811817518 node_paths=PackedStringArray("map_regions", "music_player") instance=ExtResource("27_world_ui")]
 map_regions = NodePath("../MapAreas")
+music_player = NodePath("../MusicPlayer")
 
 [node name="WorldServices" parent="." unique_id=64125197 instance=ExtResource("3_ed0w8")]
 
@@ -394,7 +395,6 @@ cutscene = ExtResource("24_rfyvl")
 
 [node name="MusicPlayer" type="AudioStreamPlayer" parent="." unique_id=1992962174]
 stream = ExtResource("23_l6gi6")
-autoplay = true
 bus = &"Music"
 
 [editable path="WorldServices"]
