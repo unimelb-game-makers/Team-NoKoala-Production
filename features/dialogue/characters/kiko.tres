@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="DialogueCharacterDefinition" format=3 uid="uid://bwrurki05yb3c"]
 
-[ext_resource type="Texture2D" uid="uid://0f0qpijoha58" path="res://assets/characters/kodoma/kodama 3.png" id="1_tdsau"]
+[ext_resource type="Texture2D" uid="uid://bwb6qf1i7mlvc" path="res://assets/characters/kodoma/kodama_bigger.png" id="1_tdsau"]
 [ext_resource type="Script" uid="uid://tgy8x2ehmraq" path="res://features/dialogue/dialogue_character_definition.gd" id="2_2w2v4"]
 
 [resource]
