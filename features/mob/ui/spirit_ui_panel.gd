@@ -14,6 +14,7 @@ signal wander_requested(npc: Npc)
 @export var close_button: Button
 @export var jobs_list: VBoxContainer
 @export var wander_button: Button
+@export var image: TextureRect
 
 
 var npc: Npc
@@ -50,6 +51,7 @@ func close() -> void:
 func _on_open() -> void:
 	current_job_label.text = "Current Job: " + npc.get_current_job_string()
 	name_label.text = str(npc.name)
+	image.texture = npc.sprite.texture
 	npc.enabled_work_types_changed.connect(_rebuild_work_types)
 	npc.change_movement()
 	_rebuild_work_types()

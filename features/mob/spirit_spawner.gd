@@ -52,6 +52,7 @@ func spawn_spirit(global_position: Vector3) -> Npc:
 	
 	global_position.y = spawn_height
 	spirit.global_position = global_position
+	spirit.sprite.texture = spirit.get_random_texture()
 
 
 	return spirit

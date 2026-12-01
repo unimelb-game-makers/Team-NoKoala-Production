@@ -153,19 +153,19 @@ metadata/_custom_type_script = "uid://dk6ro3ymqhxn8"
 
 [node name="Mobs" type="Node" parent="." unique_id=2142726113]
 
-[node name="Kodama" parent="Mobs" unique_id=1051193038 groups=["tutorial_spirit"] instance=ExtResource("10_npc")]
+[node name="SpiritWorker" parent="Mobs" unique_id=1051193038 groups=["tutorial_spirit"] instance=ExtResource("10_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1576493, 1.0040001, 0.38231874)
 
-[node name="DemoNpc2" parent="Mobs" unique_id=898216268 instance=ExtResource("10_npc")]
+[node name="SpiritWorker2" parent="Mobs" unique_id=898216268 instance=ExtResource("10_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1, 1)
 
-[node name="DemoNpc3" parent="Mobs" unique_id=1208567414 instance=ExtResource("10_npc")]
+[node name="SpiritWorker3" parent="Mobs" unique_id=1208567414 instance=ExtResource("10_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, -2)
 
-[node name="DemoNpc4" parent="Mobs" unique_id=670937746 instance=ExtResource("10_npc")]
+[node name="SpiritWorker4" parent="Mobs" unique_id=670937746 instance=ExtResource("10_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.654293, 1, -2)
 
-[node name="DemoNpc5" parent="Mobs" unique_id=453475005 instance=ExtResource("10_npc")]
+[node name="SpiritWorker5" parent="Mobs" unique_id=453475005 instance=ExtResource("10_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.654293, 1, 1.7020168)
 
 [node name="MapAreas" type="Node" parent="." unique_id=2110133301]
