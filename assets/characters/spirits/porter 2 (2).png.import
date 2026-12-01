@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bosobrqbc1fd1"
-path="res://.godot/imported/scholar 2.png-e0c3ff679ea71d995bb82b0d83d8af94.ctex"
+uid="uid://x34b3i20g3mp"
+path="res://.godot/imported/porter 2 (2).png-76f1ec7097c4ae5e2ca339950c6bb6db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/spirits/scholar 2.png"
-dest_files=["res://.godot/imported/scholar 2.png-e0c3ff679ea71d995bb82b0d83d8af94.ctex"]
+source_file="res://assets/characters/spirits/porter 2 (2).png"
+dest_files=["res://.godot/imported/porter 2 (2).png-76f1ec7097c4ae5e2ca339950c6bb6db.ctex"]
 
 [params]
 

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dfw0y5iy20my7" path="res://features/dialogue/dialogue_ui.gd" id="1_dialogue"]
 [ext_resource type="Script" uid="uid://tgy8x2ehmraq" path="res://features/dialogue/dialogue_character_definition.gd" id="2_character_type"]
 [ext_resource type="Resource" uid="uid://bbn828xh01qms" path="res://features/dialogue/characters/kaguya.tres" id="3_kaguya"]
+[ext_resource type="Resource" uid="uid://bwrurki05yb3c" path="res://features/dialogue/characters/kiko.tres" id="4_50wjx"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="4_label"]
 [ext_resource type="Texture2D" uid="uid://dqy0m5dgt13rh" path="res://assets/developer_art/backgrounds/Kaguya Concept Art.png" id="4_uwhij"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="5_responses"]
@@ -47,7 +48,7 @@ corner_radius_bottom_left = 6
 [node name="DialogueUI" type="CanvasLayer" unique_id=1840839460]
 layer = 100
 script = ExtResource("1_dialogue")
-characters = Array[ExtResource("2_character_type")]([ExtResource("3_kaguya")])
+characters = Array[ExtResource("2_character_type")]([ExtResource("3_kaguya"), ExtResource("4_50wjx")])
 
 [node name="Backdrop" type="Control" parent="." unique_id=1581110340]
 unique_name_in_owner = true

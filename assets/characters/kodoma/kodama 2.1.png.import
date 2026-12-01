@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cbthadd6a0dqt"
-path="res://.godot/imported/construction2.png-0e1d7b2c53f1f10309359392d9dd2067.ctex"
+uid="uid://bymgr0wuq7um3"
+path="res://.godot/imported/kodama 2.1.png-b6e4419718a94a336817dbdb892ff846.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/spirits/construction2.png"
-dest_files=["res://.godot/imported/construction2.png-0e1d7b2c53f1f10309359392d9dd2067.ctex"]
+source_file="res://assets/characters/kodoma/kodama 2.1.png"
+dest_files=["res://.godot/imported/kodama 2.1.png-b6e4419718a94a336817dbdb892ff846.ctex"]
 
 [params]
 

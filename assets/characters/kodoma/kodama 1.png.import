@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b8m3ij2vt3hvt"
-path="res://.godot/imported/artisan2.png-371d6caa61f3504d3c284935c698d3dd.ctex"
+uid="uid://6mxdch4bd8tu"
+path="res://.godot/imported/kodama 1.png-9aa4497294a5c2f8de97b1b982e06be9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/spirits/artisan2.png"
-dest_files=["res://.godot/imported/artisan2.png-371d6caa61f3504d3c284935c698d3dd.ctex"]
+source_file="res://assets/characters/kodoma/kodama 1.png"
+dest_files=["res://.godot/imported/kodama 1.png-9aa4497294a5c2f8de97b1b982e06be9.ctex"]
 
 [params]
 

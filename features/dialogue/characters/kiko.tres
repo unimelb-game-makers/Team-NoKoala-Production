@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DialogueCharacterDefinition" format=3 uid="uid://bwrurki05yb3c"]
+
+[ext_resource type="Texture2D" uid="uid://0f0qpijoha58" path="res://assets/characters/kodoma/kodama 3.png" id="1_tdsau"]
+[ext_resource type="Script" uid="uid://tgy8x2ehmraq" path="res://features/dialogue/dialogue_character_definition.gd" id="2_2w2v4"]
+
+[resource]
+script = ExtResource("2_2w2v4")
+speaker_key = "Kiko"
+display_name = "Kiko"
+portrait = ExtResource("1_tdsau")
+metadata/_custom_type_script = "uid://tgy8x2ehmraq"
