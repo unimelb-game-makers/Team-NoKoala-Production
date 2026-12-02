@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://56oolcarpucj"]
+
+[ext_resource type="Script" uid="uid://bja7v4u3wb1yx" path="res://features/tutorial/help_panel.gd" id="1_sr5jm"]
+
+[node name="HelpUI" type="Control" unique_id=1446155834 node_paths=PackedStringArray("help_label", "close_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_sr5jm")
+help_label = NodePath("Panel/Margin/HelpPanel/Header/Title")
+close_button = NodePath("Panel/Margin/HelpPanel/Header/Close")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1396334572]
+custom_minimum_size = Vector2(440, 50)
+propagate_maximum_size = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -290.0
+offset_top = -304.0
+offset_right = 390.0
+offset_bottom = -233.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="Panel" unique_id=849330139]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 8
+
+[node name="HelpPanel" type="VBoxContainer" parent="Panel/Margin" unique_id=53175449]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Panel/Margin/HelpPanel" unique_id=1657250802]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Panel/Margin/HelpPanel/Header" unique_id=49034732]
+custom_maximum_size = Vector2(600, 400)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Close" type="Button" parent="Panel/Margin/HelpPanel/Header" unique_id=1022075827]
+custom_minimum_size = Vector2(28, 28)
+layout_mode = 2
+focus_mode = 0
+text = "X"

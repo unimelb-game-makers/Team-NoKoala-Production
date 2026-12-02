@@ -9,7 +9,13 @@ extends CharacterBody3D
 @export var definition: NPCDefinition
 @export var ui_panels: Array[PackedScene] = []
 
+@export var spirit_sprites: Array[Texture] = []
+@export var sprite: Sprite3D
+
 signal enabled_work_types_changed
+
+func _ready() -> void:
+	sprite.texture = get_random_texture()
 
 func configure(
 	clock: FixedClock,
@@ -66,3 +72,6 @@ func whistled(center: Vector3, radius: float) -> void:
 	var dest := center + offset.normalized() * radius
 	dest.y = global_position.y
 	job_consumer.command_move_to(dest)
+
+func get_random_texture() -> Texture:
+	return spirit_sprites.pick_random()

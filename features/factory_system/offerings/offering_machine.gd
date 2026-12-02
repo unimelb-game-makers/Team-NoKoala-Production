@@ -2,11 +2,12 @@ class_name OfferingMachine
 extends BasicMachine
 
 signal stage_completed(stage_index: int, stage: OfferingStage)
-signal all_stages_completed
+signal all_stages_completed(completion_text: String)
 
 @export var stages: Array[OfferingStage] = []
 @export var input_tiles: Array[CSGBox3D]
 @export var input_shadow: Node3D
+@export var completion_text: String
 
 var current_stage_index := 0
 var _warned_missing_unlocks := false
@@ -93,7 +94,7 @@ func _on_recipe_completed(
 
 	stage_completed.emit(completed_stage_index, stage)
 	if is_complete():
-		all_stages_completed.emit()
+		all_stages_completed.emit(completion_text)
 		
 	# visual handling
 	input_tiles[current_stage_index - 1].material.albedo_color = Color.REBECCA_PURPLE

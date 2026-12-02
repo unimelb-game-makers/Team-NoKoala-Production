@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://dfpinugxi8jm3" path="res://features/telescope/telescope_assembly.gd" id="1_4j276"]
 [ext_resource type="Script" uid="uid://c3runqrrrmdm3" path="res://features/telescope/telescope_interactable.gd" id="1_pmcgo"]
-[ext_resource type="Texture2D" uid="uid://shfyk8gmv2ry" path="res://features/telescope/art/telescope.png" id="1_wfmd0"]
 [ext_resource type="PackedScene" uid="uid://dekpxnpad5mwt" path="res://features/telescope/overlay/telescope_overlay.tscn" id="3_3juyr"]
 [ext_resource type="Script" uid="uid://dtpuxjxvagclu" path="res://features/blocks/demo_block.gd" id="4_ovkha"]
 [ext_resource type="Script" uid="uid://ygqk0vj2ah23" path="res://features/blocks/block_data.gd" id="5_ps3n2"]
@@ -24,6 +23,7 @@
 [ext_resource type="Resource" uid="uid://b6c4skmcx3mc8" path="res://features/telescope/stages/telescope_stage1.tres" id="19_4j276"]
 [ext_resource type="PackedScene" uid="uid://druqqgah8dlm1" path="res://features/telescope/UI/telescope_panel.tscn" id="19_k1cjg"]
 [ext_resource type="Resource" uid="uid://dokdyo7v1driu" path="res://features/telescope/stages/telescope_stage3.tres" id="20_fopis"]
+[ext_resource type="Texture2D" uid="uid://lb28ht737ius" path="res://assets/items/telescope.png" id="24_4j276"]
 
 [sub_resource type="Resource" id="Resource_4akha"]
 script = ExtResource("5_ps3n2")
@@ -68,6 +68,8 @@ script = ExtResource("1_pmcgo")
 stages = Array[ExtResource("17_m8qp3")]([ExtResource("19_4j276"), ExtResource("18_k0tq0"), ExtResource("20_fopis")])
 telescope_machine = NodePath("../../Machine")
 overlay = NodePath("../../TelescopeOverlay")
+overlay_tip = "Hover the mouse and press E to discover each area of interest"
+unlocked_tip = "New machines unlocked! Check out the machines panel."
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Block/telescope" unique_id=292451193]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56826, 0)
@@ -107,6 +109,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
 machine = NodePath("../Machine")
 
 [node name="Sprite3D" type="Sprite3D" parent="." unique_id=1148772474]
-transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.6444027, 0)
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.67104197, -0.07812786)
+pixel_size = 0.0025
 billboard = 1
-texture = ExtResource("1_wfmd0")
+texture = ExtResource("24_4j276")

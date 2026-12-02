@@ -12,6 +12,10 @@ extends Node
 @export var tutorial_overlay: TutorialOverlay
 @export var item_stack_list_panel: ItemStackListPanel
 @export var cutscene_player: VideoStreamPlayer
+@export var music_player: AudioStreamPlayer
+@export var help_overlay: HelpPanel
+@export var telescope: Telescope
+@export var offering_machine: OfferingMachine
 
 var _gate: FeatureGate
 var _was_paused := false
@@ -43,6 +47,7 @@ func play_cutscene(stream: VideoStream) -> bool:
 func _on_cutscene_finished() -> void:
 	cutscene_player.hide()
 	get_tree().paused = _was_paused
+	music_player.play()
 
 
 func _exit_tree() -> void:
@@ -53,6 +58,8 @@ func configure(
 	faith: FaithManager,
 	placement: MachinePlacementController,
 	job_board: JobBoard,
+	telescope_assembly: TelescopeAssembly,
+	offering_machine: OfferingMachine,
 	gate: FeatureGate = null,
 	tutorial: TutorialDirector = null,
 ) -> void:
@@ -62,7 +69,16 @@ func configure(
 	tutorial_overlay.bind(tutorial)
 	spirit_ui.bind(job_board)
 	spirit_ui.wander_requested.connect(_on_wander_requested)
+	_bind_telescope(telescope_assembly)
+	_bind_offering_machine(offering_machine)
 
+func _bind_telescope(telescope_assembly: TelescopeAssembly) -> void:
+	if telescope_assembly != null:
+		telescope_assembly.telescope.help_requested.connect(_on_help_requested)
+
+func _bind_offering_machine(machine: OfferingMachine) -> void:
+	if machine != null:
+		machine.all_stages_completed.connect(_on_demo_completed)
 
 func _bind_gate(gate: FeatureGate) -> void:
 	if _gate != null:
@@ -134,3 +150,9 @@ func _hud_nodes() -> Array[Node]:
 		if layer != cutscene_layer:
 			nodes.append(layer)
 	return nodes
+
+func _on_help_requested(text: String) -> void:
+	help_overlay.open(text)
+
+func _on_demo_completed(text: String) -> void:
+	help_overlay.open(text)

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DialogueCharacterDefinition" format=3 uid="uid://ndbfls1ygpy7"]
+
+[ext_resource type="Texture2D" uid="uid://b0dsas4ha5yq0" path="res://assets/characters/kaguya/dialog/Happy.png" id="1_1ud7t"]
+[ext_resource type="Script" uid="uid://tgy8x2ehmraq" path="res://features/dialogue/dialogue_character_definition.gd" id="2_32gc1"]
+
+[resource]
+script = ExtResource("2_32gc1")
+speaker_key = "Kaguya_Happy"
+display_name = "Kaguya"
+portrait = ExtResource("1_1ud7t")

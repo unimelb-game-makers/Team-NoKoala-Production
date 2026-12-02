@@ -182,6 +182,7 @@ script = ExtResource("3_machine")
 stages = Array[ExtResource("13_stage")]([SubResource("Resource_stage"), SubResource("Resource_mp18g"), SubResource("Resource_sqtru")])
 input_tiles = [NodePath("../Block/Input3"), NodePath("../Block/Input2"), NodePath("../Block/Input1")]
 input_shadow = NodePath("../MachineInputShadows")
+completion_text = "Congratulations on finishing this demo! We hope you enjoyed playing Kaguya and The Moon Machine - Team NoKoala"
 definition = ExtResource("4_vg41c")
 enabled_recipes = Array[ExtResource("6_recipe")]([ExtResource("7_offering")])
 faith_drain_rate = 60.0

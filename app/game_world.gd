@@ -11,6 +11,7 @@ extends Node3D
 @export var items_root: Node
 @export var world_ui: WorldUI
 @export var telescope_assembly: TelescopeAssembly
+@export var offering_machine_assembly: MachineAssembly
 
 var context: WorldContext
 var _composed := false
@@ -72,6 +73,8 @@ func configure_dependencies() -> void:
 		world_services.faith_manager,
 		world_services.machine_placement_controller,
 		world_services.job_board,
+		telescope_assembly,
+		offering_machine_assembly.machine,
 		world_services.feature_gate,
 		world_services.tutorial_director,
 	)

@@ -2,11 +2,13 @@
 
 [ext_resource type="Script" uid="uid://dfw0y5iy20my7" path="res://features/dialogue/dialogue_ui.gd" id="1_dialogue"]
 [ext_resource type="Script" uid="uid://tgy8x2ehmraq" path="res://features/dialogue/dialogue_character_definition.gd" id="2_character_type"]
-[ext_resource type="Resource" uid="uid://bbn828xh01qms" path="res://features/dialogue/characters/kaguya.tres" id="3_kaguya"]
+[ext_resource type="Resource" uid="uid://bbn828xh01qms" path="res://features/dialogue/characters/kaguya_shocked.tres" id="3_kaguya"]
+[ext_resource type="Resource" uid="uid://bwrurki05yb3c" path="res://features/dialogue/characters/kiko.tres" id="4_50wjx"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="4_label"]
 [ext_resource type="Texture2D" uid="uid://dqy0m5dgt13rh" path="res://assets/developer_art/backgrounds/Kaguya Concept Art.png" id="4_uwhij"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="5_responses"]
-[ext_resource type="Texture2D" uid="uid://dv712h0vfqi8l" path="res://assets/developer_art/Character/Kaguya.png" id="5_uwhij"]
+[ext_resource type="Resource" uid="uid://ndbfls1ygpy7" path="res://features/dialogue/characters/kaguya_happy.tres" id="5_yc0ix"]
+[ext_resource type="Texture2D" uid="uid://bwb6qf1i7mlvc" path="res://assets/characters/kodoma/kodama_bigger.png" id="7_yc0ix"]
 
 [sub_resource type="Gradient" id="Gradient_dialogue_alpha"]
 interpolation_mode = 2
@@ -47,7 +49,7 @@ corner_radius_bottom_left = 6
 [node name="DialogueUI" type="CanvasLayer" unique_id=1840839460]
 layer = 100
 script = ExtResource("1_dialogue")
-characters = Array[ExtResource("2_character_type")]([ExtResource("3_kaguya")])
+characters = Array[ExtResource("2_character_type")]([ExtResource("3_kaguya"), ExtResource("4_50wjx"), ExtResource("5_yc0ix")])
 
 [node name="Backdrop" type="Control" parent="." unique_id=1581110340]
 unique_name_in_owner = true
@@ -84,8 +86,8 @@ offset_right = 161.0
 grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
-texture = ExtResource("5_uwhij")
-expand_mode = 1
+texture = ExtResource("7_yc0ix")
+expand_mode = 2
 stretch_mode = 6
 
 [node name="DialogueArea" type="MarginContainer" parent="Backdrop" unique_id=577746572]
