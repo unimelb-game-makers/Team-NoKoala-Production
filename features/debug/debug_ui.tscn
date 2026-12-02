@@ -1,8 +1,8 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://r6tkcrucbm8m"]
 
-[ext_resource type="Script" path="res://features/debug/debug_ui.gd" id="1_debug"]
+[ext_resource type="Script" uid="uid://imr6vv7ngo43" path="res://features/debug/debug_ui.gd" id="1_debug"]
 
-[node name="DebugUI" type="CanvasLayer" node_paths=PackedStringArray("toggle_button", "panel", "close_button", "faith_value_label", "faith_spinbox", "set_faith_button", "item_list", "spawn_item_button")]
+[node name="DebugUI" type="CanvasLayer" unique_id=1002442173 node_paths=PackedStringArray("toggle_button", "panel", "close_button", "faith_value_label", "faith_spinbox", "set_faith_button", "item_list", "spawn_item_button")]
 layer = 10
 script = ExtResource("1_debug")
 toggle_button = NodePath("ToggleButton")
@@ -14,7 +14,8 @@ set_faith_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/FaithI
 item_list = NodePath("PanelContainer/MarginContainer/VBoxContainer/ItemList")
 spawn_item_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/SpawnItemButton")
 
-[node name="ToggleButton" type="Button" parent="."]
+[node name="ToggleButton" type="Button" parent="." unique_id=1863928079]
+visible = false
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -26,7 +27,7 @@ grow_horizontal = 0
 tooltip_text = "Toggle Debug UI (F3)"
 text = "Debug (F3)"
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1084976491]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -36,71 +37,71 @@ offset_right = -16.0
 offset_bottom = 460.0
 grow_horizontal = 0
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=215567733]
 layout_mode = 2
 theme_override_constants/margin_left = 12
 theme_override_constants/margin_top = 12
 theme_override_constants/margin_right = 12
 theme_override_constants/margin_bottom = 12
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=900246649]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="HeaderRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HeaderRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=961516482]
 layout_mode = 2
 
-[node name="TitleLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HeaderRow"]
+[node name="TitleLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/HeaderRow" unique_id=916597769]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Debug Tools"
 
-[node name="CloseButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HeaderRow"]
+[node name="CloseButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/HeaderRow" unique_id=880396296]
 layout_mode = 2
 text = "X"
 
-[node name="HSeparator" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=865276278]
 layout_mode = 2
 
-[node name="FaithHeaderRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="FaithHeaderRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1746510234]
 layout_mode = 2
 
-[node name="FaithLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/FaithHeaderRow"]
+[node name="FaithLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/FaithHeaderRow" unique_id=934154404]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Faith"
 
-[node name="FaithValueLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/FaithHeaderRow"]
+[node name="FaithValueLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/FaithHeaderRow" unique_id=292089228]
 layout_mode = 2
 text = "0 / 0"
 
-[node name="FaithInputRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="FaithInputRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1626723567]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="FaithSpinBox" type="SpinBox" parent="PanelContainer/MarginContainer/VBoxContainer/FaithInputRow"]
+[node name="FaithSpinBox" type="SpinBox" parent="PanelContainer/MarginContainer/VBoxContainer/FaithInputRow" unique_id=824402206]
 layout_mode = 2
 size_flags_horizontal = 3
 max_value = 1000.0
 step = 10.0
 
-[node name="SetFaithButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/FaithInputRow"]
+[node name="SetFaithButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer/FaithInputRow" unique_id=1247945833]
 layout_mode = 2
 text = "Set"
 
-[node name="HSeparator2" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HSeparator2" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=951943200]
 layout_mode = 2
 
-[node name="SpawnItemLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="SpawnItemLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=632393150]
 layout_mode = 2
 text = "Spawn Item"
 
-[node name="ItemList" type="ItemList" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="ItemList" type="ItemList" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=474657055]
 custom_minimum_size = Vector2(0, 160)
 layout_mode = 2
 size_flags_vertical = 3
 fixed_icon_size = Vector2i(24, 24)
 
-[node name="SpawnItemButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="SpawnItemButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=29253272]
 layout_mode = 2
 text = "Spawn Selected Item"
