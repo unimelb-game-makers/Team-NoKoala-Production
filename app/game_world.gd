@@ -72,6 +72,7 @@ func configure_dependencies() -> void:
 		world_services.faith_manager,
 		world_services.machine_placement_controller,
 		world_services.job_board,
+		telescope_assembly,
 		world_services.feature_gate,
 		world_services.tutorial_director,
 	)

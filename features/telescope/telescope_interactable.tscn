@@ -68,6 +68,8 @@ script = ExtResource("1_pmcgo")
 stages = Array[ExtResource("17_m8qp3")]([ExtResource("19_4j276"), ExtResource("18_k0tq0"), ExtResource("20_fopis")])
 telescope_machine = NodePath("../../Machine")
 overlay = NodePath("../../TelescopeOverlay")
+overlay_tip = "Hover the mouse and press E to discover each area of interest"
+unlocked_tip = "New machines unlocked! Check out the machines panel."
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Block/telescope" unique_id=292451193]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56826, 0)

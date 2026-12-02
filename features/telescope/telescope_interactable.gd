@@ -4,6 +4,8 @@ extends StaticBody3D
 @export var stages: Array[TelescopeStage] = []
 @export var telescope_machine : TelescopeMachine
 @export var overlay : TelescopeOverlay
+@export var overlay_tip: String
+@export var unlocked_tip: String
 
 var current_stage : int = 0
 var in_discovery : bool = false
@@ -16,6 +18,8 @@ var _views: Array[TelescopeView] = []
 signal stage_advanced(stage: TelescopeStage)
 ## Emitted when the stage the player is working towards changes, or the last one is done.
 signal stage_changed
+## Emitted when the help panel pop up is needed
+signal help_requested(text: String)
 
 
 func configure(p_progression_manager: ProgressionManager) -> void:
@@ -66,8 +70,9 @@ func try_open_discovery() -> bool:
 
 
 func _enter_discovery() -> void:
-	# TO DO: check if we want to open it immediately or need another interaction
 	overlay.open(_views[current_stage])
+	if current_stage == 0:
+		help_requested.emit(overlay_tip)
 	in_discovery = true
 
 func _advance_stage() -> void:
@@ -87,4 +92,6 @@ func _on_zones_unlocked(view: TelescopeView) -> void:
 		return
 	in_discovery = false
 	telescope_machine.resume()
+	overlay.close()
+	help_requested.emit(unlocked_tip)
 	_advance_stage()
