@@ -77,7 +77,7 @@ func close() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if not visible:
 		return
-	if event.is_action_pressed("interact"):
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
 		for zone: TelescopeZone in current_view.find_children("*", "TelescopeZone", true, false):
 			if zone.is_mouse_over():
 				zone.try_unlock()

@@ -71,8 +71,6 @@ func try_open_discovery() -> bool:
 
 func _enter_discovery() -> void:
 	overlay.open(_views[current_stage])
-	if current_stage == 0:
-		help_requested.emit(overlay_tip)
 	in_discovery = true
 
 func _advance_stage() -> void:
