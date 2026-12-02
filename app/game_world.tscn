@@ -89,7 +89,7 @@ size = Vector3(3, 2, 3)
 [sub_resource type="BoxShape3D" id="BoxShape3D_dialogue_trigger"]
 size = Vector3(4, 3, 4)
 
-[node name="GameWorld" type="Node3D" unique_id=109266780 node_paths=PackedStringArray("world_services", "grid", "player", "spring_arm", "mobs_root", "machines_root", "buildings_root", "items_root", "world_ui", "telescope_assembly")]
+[node name="GameWorld" type="Node3D" unique_id=109266780 node_paths=PackedStringArray("world_services", "grid", "player", "spring_arm", "mobs_root", "machines_root", "buildings_root", "items_root", "world_ui", "telescope_assembly", "offering_machine_assembly")]
 script = ExtResource("1_world")
 world_services = NodePath("WorldServices")
 grid = NodePath("GridMap")
@@ -101,6 +101,7 @@ buildings_root = NodePath("Buildings")
 items_root = NodePath("Items")
 world_ui = NodePath("WorldUI")
 telescope_assembly = NodePath("Machines/Telescope")
+offering_machine_assembly = NodePath("Machines/OfferingMachine")
 
 [node name="WorldUI" parent="." unique_id=1811817518 node_paths=PackedStringArray("map_regions", "music_player") instance=ExtResource("27_world_ui")]
 map_regions = NodePath("../MapAreas")

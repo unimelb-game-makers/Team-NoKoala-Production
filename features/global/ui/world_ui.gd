@@ -15,6 +15,7 @@ extends Node
 @export var music_player: AudioStreamPlayer
 @export var help_overlay: HelpPanel
 @export var telescope: Telescope
+@export var offering_machine: OfferingMachine
 
 var _gate: FeatureGate
 var _was_paused := false
@@ -58,6 +59,7 @@ func configure(
 	placement: MachinePlacementController,
 	job_board: JobBoard,
 	telescope_assembly: TelescopeAssembly,
+	offering_machine: OfferingMachine,
 	gate: FeatureGate = null,
 	tutorial: TutorialDirector = null,
 ) -> void:
@@ -68,11 +70,15 @@ func configure(
 	spirit_ui.bind(job_board)
 	spirit_ui.wander_requested.connect(_on_wander_requested)
 	_bind_telescope(telescope_assembly)
-	telescope_assembly.telescope.help_requested.connect(_on_help_requested)
+	_bind_offering_machine(offering_machine)
 
 func _bind_telescope(telescope_assembly: TelescopeAssembly) -> void:
 	if telescope_assembly != null:
 		telescope_assembly.telescope.help_requested.connect(_on_help_requested)
+
+func _bind_offering_machine(machine: OfferingMachine) -> void:
+	if machine != null:
+		machine.all_stages_completed.connect(_on_demo_completed)
 
 func _bind_gate(gate: FeatureGate) -> void:
 	if _gate != null:
@@ -146,4 +152,7 @@ func _hud_nodes() -> Array[Node]:
 	return nodes
 
 func _on_help_requested(text: String) -> void:
+	help_overlay.open(text)
+
+func _on_demo_completed(text: String) -> void:
 	help_overlay.open(text)
