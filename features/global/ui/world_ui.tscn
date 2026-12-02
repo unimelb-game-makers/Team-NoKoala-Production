@@ -58,8 +58,10 @@ visible = false
 [node name="ItemStackListPanel" parent="CanvasLayer" unique_id=375215455 instance=ExtResource("6_itemst")]
 
 [node name="SpiritUI" parent="CanvasLayer" unique_id=1446155834 groups=["tutorial_spirit_ui"] instance=ExtResource("9_pacug")]
+visible = false
 
 [node name="HelpUI" parent="CanvasLayer" unique_id=1662483327 instance=ExtResource("10_pkmlm")]
+visible = false
 
 [node name="CutsceneLayer" type="CanvasLayer" parent="." unique_id=1891303320]
 process_mode = 3
