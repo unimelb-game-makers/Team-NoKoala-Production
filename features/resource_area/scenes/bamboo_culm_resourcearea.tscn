@@ -38,6 +38,7 @@ block_data = SubResource("Resource_vy8n8")
 transform_root = NodePath("..")
 
 [node name="models" type="Node3D" parent="Block" unique_id=462081937]
+visible = false
 
 [node name="bamboo" parent="Block/models" unique_id=1259482766 instance=ExtResource("5_7jsrb")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 1.144736, 0.24181795)
@@ -50,7 +51,6 @@ transform = Transform3D(0.37143165, 0, -0.33472157, 0, 0.5, 0, 0.33472157, 0, 0.
 
 [node name="Sprite3D" type="Sprite3D" parent="Block" unique_id=17269070]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.965, 0)
-visible = false
 billboard = 1
 texture_filter = 0
 texture = ExtResource("9_1tqxr")
