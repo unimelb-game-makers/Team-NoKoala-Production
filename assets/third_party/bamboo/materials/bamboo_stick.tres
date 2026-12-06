@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b5vjurlmnomwd" path="res://assets/third_party/bamboo/bamboo_bamboo stick 3 bake.png" id="1_stick"]
+
+[resource]
+resource_name = "bamboo stick 3"
+albedo_texture = ExtResource("1_stick")
+roughness = 0.6900348
