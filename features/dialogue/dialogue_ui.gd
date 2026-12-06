@@ -6,7 +6,7 @@ signal finished
 @export var characters: Array[DialogueCharacterDefinition] = []
 
 @onready var backdrop: Control = %Backdrop
-@onready var background: TextureRect = $Backdrop/Background
+@onready var background: TextureRect = %Background
 @onready var portrait: TextureRect = %Portrait
 @onready var nameplate: PanelContainer = %Nameplate
 @onready var character_label: Label = %CharacterLabel

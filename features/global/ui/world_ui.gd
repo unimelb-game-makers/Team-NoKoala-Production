@@ -11,6 +11,7 @@ extends Node
 @export var map_regions: Node
 @export var tutorial_overlay: TutorialOverlay
 @export var item_stack_list_panel: ItemStackListPanel
+@export var cutscene_layer: CanvasLayer
 @export var cutscene_player: VideoStreamPlayer
 @export var music_player: AudioStreamPlayer
 @export var help_overlay: HelpPanel
@@ -37,6 +38,8 @@ func play_cutscene(stream: VideoStream) -> bool:
 	if cutscene_player.is_playing() or stream == null:
 		return false
 	cutscene_player.stream = stream
+	if cutscene_layer != null:
+		cutscene_layer.show()
 	cutscene_player.show()
 	_was_paused = get_tree().paused
 	get_tree().paused = true
@@ -46,6 +49,8 @@ func play_cutscene(stream: VideoStream) -> bool:
 
 func _on_cutscene_finished() -> void:
 	cutscene_player.hide()
+	if cutscene_layer != null:
+		cutscene_layer.hide()
 	get_tree().paused = _was_paused
 	music_player.play()
 
@@ -140,7 +145,6 @@ func set_hud_hidden(hidden: bool) -> void:
 
 
 func _hud_nodes() -> Array[Node]:
-	var cutscene_layer := cutscene_player.get_parent()
 	var nodes: Array[Node] = []
 	for child in get_children():
 		if child is CanvasItem:

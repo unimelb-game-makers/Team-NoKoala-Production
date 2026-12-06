@@ -51,17 +51,32 @@ layer = 100
 script = ExtResource("1_dialogue")
 characters = Array[ExtResource("2_character_type")]([ExtResource("3_kaguya"), ExtResource("4_50wjx"), ExtResource("5_yc0ix")])
 
-[node name="Backdrop" type="Control" parent="." unique_id=1581110340]
-unique_name_in_owner = true
-layout_mode = 3
+[node name="BlackBackdrop" type="ColorRect" parent="." unique_id=1581110341]
+z_index = -2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="." unique_id=1581110342]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 1.7777778
+
+[node name="Backdrop" type="Control" parent="AspectRatioContainer" unique_id=1581110340]
+unique_name_in_owner = true
+clip_contents = true
+layout_mode = 2
 focus_mode = 2
 
-[node name="Background" type="TextureRect" parent="Backdrop" unique_id=1759580954]
+[node name="Background" type="TextureRect" parent="AspectRatioContainer/Backdrop" unique_id=1759580954]
+unique_name_in_owner = true
 z_index = -1
 layout_mode = 1
 anchors_preset = 15
@@ -70,8 +85,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("4_uwhij")
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Portrait" type="TextureRect" parent="Backdrop" unique_id=579314601]
+[node name="Portrait" type="TextureRect" parent="AspectRatioContainer/Backdrop" unique_id=579314601]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.9)
 layout_mode = 1
@@ -88,9 +105,9 @@ grow_vertical = 0
 mouse_filter = 2
 texture = ExtResource("7_yc0ix")
 expand_mode = 2
-stretch_mode = 6
+stretch_mode = 5
 
-[node name="DialogueArea" type="MarginContainer" parent="Backdrop" unique_id=577746572]
+[node name="DialogueArea" type="MarginContainer" parent="AspectRatioContainer/Backdrop" unique_id=577746572]
 z_index = 1
 custom_minimum_size = Vector2(0, 230)
 custom_maximum_size = Vector2(-1, 230)
@@ -104,24 +121,24 @@ grow_horizontal = 2
 grow_vertical = 0
 mouse_filter = 2
 
-[node name="AlphaGradient" type="TextureRect" parent="Backdrop/DialogueArea" unique_id=87305086]
+[node name="AlphaGradient" type="TextureRect" parent="AspectRatioContainer/Backdrop/DialogueArea" unique_id=87305086]
 layout_mode = 2
 mouse_filter = 2
 texture = SubResource("GradientTexture2D_dialogue_alpha")
 expand_mode = 1
 
-[node name="Panel" type="PanelContainer" parent="Backdrop/DialogueArea" unique_id=665813059]
+[node name="Panel" type="PanelContainer" parent="AspectRatioContainer/Backdrop/DialogueArea" unique_id=665813059]
 layout_mode = 2
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_dialogue_bar")
 
-[node name="TextAndChoices" type="VBoxContainer" parent="Backdrop/DialogueArea/Panel" unique_id=661628400]
+[node name="TextAndChoices" type="VBoxContainer" parent="AspectRatioContainer/Backdrop/DialogueArea/Panel" unique_id=661628400]
 layout_mode = 2
 size_flags_horizontal = 3
 mouse_filter = 2
 theme_override_constants/separation = 15
 
-[node name="DialogueLabel" parent="Backdrop/DialogueArea/Panel/TextAndChoices" unique_id=1294142199 instance=ExtResource("4_label")]
+[node name="DialogueLabel" parent="AspectRatioContainer/Backdrop/DialogueArea/Panel/TextAndChoices" unique_id=1294142199 instance=ExtResource("4_label")]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 180)
 layout_mode = 2
@@ -131,7 +148,7 @@ theme_override_colors/default_color = Color(0.96, 0.95, 1, 0.98)
 theme_override_font_sizes/normal_font_size = 24
 text = "lorem ipsum dolor sit amet consectetur adipiscing elit minim nihil culpa ut qui minus sit eligendi veniam praesentium dolor quibusdam nulla"
 
-[node name="Nameplate" type="PanelContainer" parent="Backdrop" unique_id=1431556345]
+[node name="Nameplate" type="PanelContainer" parent="AspectRatioContainer/Backdrop" unique_id=1431556345]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 119.445
@@ -142,7 +159,7 @@ size_flags_horizontal = 0
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_nameplate")
 
-[node name="CharacterLabel" type="Label" parent="Backdrop/Nameplate" unique_id=1518890584]
+[node name="CharacterLabel" type="Label" parent="AspectRatioContainer/Backdrop/Nameplate" unique_id=1518890584]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.88, 0.94, 0.96)
@@ -150,7 +167,7 @@ theme_override_font_sizes/font_size = 22
 text = "Character"
 horizontal_alignment = 1
 
-[node name="ResponsesMenu" type="VBoxContainer" parent="Backdrop" unique_id=1244549563 node_paths=PackedStringArray("response_template")]
+[node name="ResponsesMenu" type="VBoxContainer" parent="AspectRatioContainer/Backdrop" unique_id=1244549563 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1
@@ -166,13 +183,13 @@ theme_override_constants/separation = 6
 script = ExtResource("5_responses")
 response_template = NodePath("ResponseTemplate")
 
-[node name="ResponseTemplate" type="Button" parent="Backdrop/ResponsesMenu" unique_id=57070062]
+[node name="ResponseTemplate" type="Button" parent="AspectRatioContainer/Backdrop/ResponsesMenu" unique_id=57070062]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Choice"
 
-[node name="ContinueHint" type="Label" parent="Backdrop" unique_id=1779952951]
+[node name="ContinueHint" type="Label" parent="AspectRatioContainer/Backdrop" unique_id=1779952951]
 unique_name_in_owner = true
 z_index = 2
 layout_mode = 0
