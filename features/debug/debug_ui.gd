@@ -6,6 +6,8 @@ const ITEM_DEFINITIONS_DIR := "res://features/factory_system/factory_items/item_
 @export var toggle_button: Button
 @export var panel: PanelContainer
 @export var close_button: Button
+@export var fps_value_label: Label
+@export var fps_graph: FpsGraph
 @export var faith_value_label: Label
 @export var faith_spinbox: SpinBox
 @export var set_faith_button: Button
@@ -28,6 +30,7 @@ func _ready() -> void:
 	panel.gui_input.connect(_on_debug_area_gui_input)
 	_load_item_definitions()
 	panel.hide()
+	_sync_fps_ui()
 	_update_controls()
 
 
@@ -69,7 +72,15 @@ func toggle() -> void:
 func open() -> void:
 	if _context != null and _context.faith != null:
 		_sync_faith_ui(_context.faith.current_faith, _context.faith.max_faith)
+	_sync_fps_ui()
+	if fps_graph != null:
+		fps_graph.record_sample()
 	panel.show()
+
+
+func _process(_delta: float) -> void:
+	if visible and panel.visible:
+		_sync_fps_ui()
 
 
 func close() -> void:
@@ -115,6 +126,11 @@ func _display_name_for(definition: FactoryItemDefinition) -> String:
 	if not definition.item_name.is_empty():
 		return definition.item_name
 	return str(FactoryItemDefinition.FactoryItemID.keys()[definition.item_key])
+
+
+func _sync_fps_ui() -> void:
+	if fps_value_label != null:
+		fps_value_label.text = "%.0f" % Engine.get_frames_per_second()
 
 
 func _on_faith_changed(current_faith: float, max_faith: float) -> void:

@@ -1,13 +1,16 @@
 [gd_scene format=3 uid="uid://r6tkcrucbm8m"]
 
 [ext_resource type="Script" uid="uid://imr6vv7ngo43" path="res://features/debug/debug_ui.gd" id="1_debug"]
+[ext_resource type="Script" path="res://features/debug/fps_graph.gd" id="2_fps_graph"]
 
-[node name="DebugUI" type="CanvasLayer" unique_id=1002442173 node_paths=PackedStringArray("toggle_button", "panel", "close_button", "faith_value_label", "faith_spinbox", "set_faith_button", "item_list", "spawn_item_button")]
+[node name="DebugUI" type="CanvasLayer" unique_id=1002442173 node_paths=PackedStringArray("toggle_button", "panel", "close_button", "fps_value_label", "fps_graph", "faith_value_label", "faith_spinbox", "set_faith_button", "item_list", "spawn_item_button")]
 layer = 10
 script = ExtResource("1_debug")
 toggle_button = NodePath("ToggleButton")
 panel = NodePath("PanelContainer")
 close_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HeaderRow/CloseButton")
+fps_value_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/FPSRow/FPSValueLabel")
+fps_graph = NodePath("PanelContainer/MarginContainer/VBoxContainer/FPSGraph")
 faith_value_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/FaithHeaderRow/FaithValueLabel")
 faith_spinbox = NodePath("PanelContainer/MarginContainer/VBoxContainer/FaithInputRow/FaithSpinBox")
 set_faith_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/FaithInputRow/SetFaithButton")
@@ -34,7 +37,7 @@ anchor_right = 1.0
 offset_left = -316.0
 offset_top = 100.0
 offset_right = -16.0
-offset_bottom = 460.0
+offset_bottom = 570.0
 grow_horizontal = 0
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=215567733]
@@ -61,6 +64,26 @@ layout_mode = 2
 text = "X"
 
 [node name="HSeparator" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=865276278]
+layout_mode = 2
+
+[node name="FPSRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="FPSLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/FPSRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "FPS"
+
+[node name="FPSValueLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/FPSRow"]
+layout_mode = 2
+text = "0"
+
+[node name="FPSGraph" type="Control" parent="PanelContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+script = ExtResource("2_fps_graph")
+
+[node name="HSeparatorFPS" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer"]
 layout_mode = 2
 
 [node name="FaithHeaderRow" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1746510234]
