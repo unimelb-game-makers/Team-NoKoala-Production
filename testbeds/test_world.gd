@@ -13,6 +13,7 @@ extends Node3D
 @export var mobs_root: Node
 @export var machines_root: Node
 @export var telescope_assembly: TelescopeAssembly
+@export var offering_machine_assembly: MachineAssembly
 
 
 func _enter_tree() -> void:
@@ -94,6 +95,8 @@ func configure_dependencies() -> void:
 			world_services.faith_manager,
 			world_services.machine_placement_controller,
 			world_services.job_board,
+			telescope_assembly,
+			offering_machine_assembly.machine if offering_machine_assembly != null else null,
 			world_services.feature_gate,
 			world_services.tutorial_director,
 		)

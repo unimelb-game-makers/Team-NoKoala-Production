@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://dlyc4alq4oq6v" path="res://assets/items/bamboo.png" id="1_placeholder"]
+
+[node name="InputShadow" type="Sprite3D"]
+modulate = Color(0.6, 0.8, 1, 0.55)
+pixel_size = 0.015
+billboard = 1
+no_depth_test = true
+render_priority = 10
+texture = ExtResource("1_placeholder")

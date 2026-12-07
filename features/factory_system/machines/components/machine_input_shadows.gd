@@ -2,6 +2,10 @@ class_name MachineInputShadows
 extends Node3D
 
 ## Optional machine component that previews missing recipe inputs at their cells.
+
+## Sprite used for each preview. A scene (rather than a Sprite3D built in code) so
+## [ShaderWarmup] can pre-compile its shader; its texture is only a placeholder.
+const SHADOW_SPRITE_SCENE := preload("res://features/factory_system/machines/components/input_shadow_sprite.tscn")
 @export var height_above_cell := 0.7
 @export var icon_pixel_size := 0.015
 @export var refresh_interval := 0.1
@@ -115,15 +119,11 @@ func _has_item_at_cell(cell: Vector3i, item: FactoryItemDefinition) -> bool:
 
 
 func _create_shadow(item: FactoryItemDefinition) -> Sprite3D:
-	var sprite := Sprite3D.new()
-	sprite.name = "InputShadow"
+	var sprite := SHADOW_SPRITE_SCENE.instantiate() as Sprite3D
 	sprite.texture = item.texture
 	sprite.pixel_size = icon_pixel_size
 	var scale_factor := 32.0 / maxf(sprite.texture.get_width(), sprite.texture.get_height())
 	sprite.scale = 2.0 * Vector3.ONE * scale_factor
-	sprite.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-	sprite.no_depth_test = true
-	sprite.render_priority = 10
 	sprite.modulate = shadow_color
 	add_child(sprite)
 	return sprite
