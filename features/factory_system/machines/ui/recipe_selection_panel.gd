@@ -1,9 +1,7 @@
 class_name RecipeSelectionPanel
 extends MachineUIPanel
 
-const CELL_SCENE := preload(
-	"res://features/factory_system/machines/ui/recipe_grid_cell.tscn"
-)
+@export var CELL_SCENE: PackedScene
 
 @export var recipe_panel: RecipePanel
 @export var grid: GridContainer

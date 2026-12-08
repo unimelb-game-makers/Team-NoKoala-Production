@@ -1,12 +1,11 @@
 class_name SpiritUI
 extends Control
 
-const CELL_SCENE := preload(
-	"res://features/factory_system/machines/ui/work_type_cell.tscn"
-)
 
 signal close_requested
 signal wander_requested(npc: Npc)
+
+@export var CELL_SCENE: PackedScene
 
 @export var container: VBoxContainer
 @export var name_label: Label

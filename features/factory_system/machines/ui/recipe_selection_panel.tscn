@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" uid="uid://b465d6ysbfqr4" path="res://features/factory_system/machines/ui/recipe_selection_panel.gd" id="1_panel"]
 [ext_resource type="PackedScene" path="res://features/factory_system/machines/ui/recipe_panel.tscn" id="2_recipe_panel"]
+[ext_resource type="PackedScene" uid="uid://bxjnjrrvo3oir" path="res://features/factory_system/machines/ui/recipe_grid_cell.tscn" id="2_tg5si"]
 
 [node name="RecipeSelectionPanel" type="VBoxContainer" unique_id=1514363918 node_paths=PackedStringArray("recipe_panel", "grid")]
 theme_override_constants/separation = 8
 script = ExtResource("1_panel")
+CELL_SCENE = ExtResource("2_tg5si")
 recipe_panel = NodePath("Detail")
 grid = NodePath("Recipes/Grid")
 tab_title = "Recipes"
