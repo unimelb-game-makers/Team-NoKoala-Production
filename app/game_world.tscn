@@ -26,10 +26,6 @@
 [ext_resource type="Resource" uid="uid://bubj718ypkuw3" path="res://features/factory_system/machines/machine_definitions/ritual.tres" id="15_7hq8t"]
 [ext_resource type="Script" uid="uid://cika06cl7wyhm" path="res://features/dialogue/player_entry_dialogue_trigger.gd" id="15_dialogue_trigger"]
 [ext_resource type="Texture2D" uid="uid://bo6nfkwxmtb0w" path="res://assets/third_party/Stylized_GrassAndDirt/JPEG/Stylized_HandpaintedGrass_02/Stylized_HandpaintedGrass_02_normal.jpg" id="15_jn2gv"]
-[ext_resource type="Script" path="res://features/global/shader_warmup.gd" id="60_warmup"]
-[ext_resource type="PackedScene" uid="uid://c1njpek2jm8oe" path="res://assets/third_party/bamboo/bamboo.glb" id="61_bamboo_glb"]
-[ext_resource type="PackedScene" path="res://features/factory_system/machines/components/input_shadow_sprite.tscn" id="62_input_shadow"]
-[ext_resource type="PackedScene" uid="uid://ys4q2d2wn4on" path="res://features/player/kaguya_model.tscn" id="63_kaguya_model"]
 [ext_resource type="PackedScene" uid="uid://be82o1ojr2xs7" path="res://features/resource_area/scenes/bamboo_culm_resourcearea.tscn" id="16_jn2gv"]
 [ext_resource type="Resource" uid="uid://b3b6pw2kp432" path="res://features/factory_system/recipes/recipe_definitions/ritual_recipe.tres" id="16_qi48s"]
 [ext_resource type="Resource" uid="uid://5esfvqn6ij18" path="res://features/factory_system/recipes/recipe_definitions/ritual_recipe2.tres" id="17_ym6vy"]
@@ -44,6 +40,10 @@
 [ext_resource type="PackedScene" uid="uid://edwc1nabnbno" path="res://features/global/ui/world_ui.tscn" id="27_world_ui"]
 [ext_resource type="PackedScene" uid="uid://brotbmlwb1jik" path="res://features/telescope/telescope_interactable.tscn" id="35_u2esi"]
 [ext_resource type="Script" uid="uid://ovdm25kftv6d" path="res://testbeds/map_area_trigger.gd" id="50_u2esi"]
+[ext_resource type="Script" uid="uid://bh0gdn5mjwrcy" path="res://features/global/shader_warmup.gd" id="60_warmup"]
+[ext_resource type="PackedScene" uid="uid://c1njpek2jm8oe" path="res://assets/third_party/bamboo/bamboo.glb" id="61_bamboo_glb"]
+[ext_resource type="PackedScene" path="res://features/factory_system/machines/components/input_shadow_sprite.tscn" id="62_input_shadow"]
+[ext_resource type="PackedScene" uid="uid://ys4q2d2wn4on" path="res://features/player/kaguya_model.tscn" id="63_kaguya_model"]
 
 [sub_resource type="ConvexPolygonShape3D" id="GroundShape_world"]
 points = PackedVector3Array(-500, 0, -500, -500, 0, 500, 500, 0, -500, 500, 0, 500)
